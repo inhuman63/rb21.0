@@ -1,0 +1,48 @@
+rabexon/
+└─ images/
+   ├─ common/
+   │  └─ logo.svg
+   ├─ home/
+   │  ├─ hero-1.jpg
+   │  ├─ hero-2.jpg
+   │  ├─ hero-3.jpg
+   │  ├─ welcome-1.jpg
+   │  └─ welcome-2.jpg
+   ├─ clients/
+   │  ├─ client-01.png
+   │  ├─ client-02.png
+   │  ├─ client-03.png
+   │  ├─ client-04.png
+   │  ├─ client-05.png
+   │  └─ client-06.png
+   ├─ associates/
+   │  ├─ associate-01.png
+   │  ├─ associate-02.png
+   │  ├─ associate-03.png
+   │  ├─ associate-04.png
+   │  ├─ associate-05.png
+   │  └─ associate-06.png
+   ├─ about/
+   │  ├─ about-1.jpg
+   │  ├─ about-2.jpg
+   │  ├─ mission-1.jpg
+   │  ├─ vision-1.jpg
+   │  ├─ values-1.jpg
+   │  └─ values-2.jpg
+   ├─ services/
+   │  ├─ service-01.jpg
+   │  ├─ service-02.jpg
+   │  ├─ service-03.jpg
+   │  ├─ service-04.jpg
+   │  ├─ service-05.jpg
+   │  ├─ service-06.jpg
+   │  ├─ service-07.jpg
+   │  ├─ service-08.jpg
+   │  └─ service-09.jpg
+   └─ products/
+      ├─ men/
+      │  ├─ men-01.jpg ... men-44.jpg
+      ├─ women/
+      │  ├─ women-01.jpg ... women-15.jpg
+      └─ kid/
+         ├─ kid-01.jpg ... kid-21.jpg
